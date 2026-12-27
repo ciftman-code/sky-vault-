@@ -52,6 +52,18 @@
 <section class="panel" id="plan-next-upgrade"><h2>💡 Before spending coins on an upgrade</h2>
 <ol><li>Identify the activity you want to improve.</li><li>Find the exact problem: a missing requirement, a weak stat, a collection unlock or a quality-of-life issue.</li><li>Check the item's SkyBlock ID and in-game requirements using the <a href="/item-database">Item Vault</a>.</li><li>Compare current market data in the <a href="/bazaar">Bazaar Explorer</a> and recipe ingredients in <a href="/craft-flip">Craft Flip</a>.</li><li>Keep enough coins for the next progression requirement rather than spending your entire balance on one purchase.</li></ol>
 <div class="notice"><b>Important:</b> game balance and item values change. This is a planning guide, not a fixed meta or guarantee that one item is best for every player.</div></section>
+<section class="panel" id="roadmap-2027">
+<h2>What is planned for SkyBlock in Q1 2027?</h2>
+<p class="muted">Hypixel's published roadmap points to new combat content alongside quality-of-life work. These are plans, not live features or guaranteed release dates.</p>
+<div class="grid">
+<div><b>🏰 Pale Citadel</b><p class="muted">The announced major content update for the first quarter of 2027.</p></div>
+<div><b>🏹 Skeleton Slayer</b><p class="muted">A planned ranged-damage Slayer designed around instanced encounters and custom models.</p></div>
+<div><b>🧭 Dojo, Mirrorverse & Quests</b><p class="muted">Planned quality-of-life work includes addressing ping-heavy progression and beginning to modernise older quest systems.</p></div>
+<div><b>🧩 Mobdoku</b><p class="muted">An optional daily puzzle planned for Torrhus Canyon.</p></div>
+</div>
+<p class="muted">Roadmaps can change as development and community feedback evolve. Check Hypixel's announcement for the latest official status.</p>
+<a class="btn secondary" href="https://hypixel.net/threads/skyblock-2026-recap.6179248/" target="_blank" rel="noopener noreferrer">Read Hypixel's official 2026 recap & 2027 roadmap ↗</a>
+</section>
 </main><footer class="footer">Skyblock Hub · Unofficial fan-made companion, not affiliated with Hypixel or Mojang.</footer>
 <script>const $=id=>document.getElementById(id);$('plan').addEventListener('click',()=>{const c=Number($('current').value),t=Number($('target').value),s=Number($('session').value),out=$('result');if(['current','target','session'].some(id=>$(id).value==='')||![c,t,s].every(Number.isFinite)||c<0||t<0||s<=0){out.textContent='Please enter valid non-negative coin amounts and a session estimate greater than zero.';return}out.textContent=t<=c?'You already reached this coin target.':Math.ceil((t-c)/s)+' session(s) at your own estimate. Actual earnings can be different.'});
 const checklist=Array.from(document.querySelectorAll('#quick-checklist .check input[type="checkbox"]'));
