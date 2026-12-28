@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a22">
+<title>Pet Growth Guide — Hypixel SkyBlock 0.28 | SkyBlock Hub</title>
+<meta name="description" content="Understand Pet Growth in Hypixel SkyBlock 0.28: how the stat boosts pet XP, where it comes from, what changed from Pet Luck, and a simple XP estimator.">
+<link rel="canonical" href="https://skyblock-vault.vercel.app/pet-growth-guide">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Pet Growth Guide — Hypixel SkyBlock 0.28">
+<meta property="og:description" content="A source-linked guide to the Pet Growth stat introduced in SkyBlock 0.28, with a simple XP estimator.">
+<meta property="og:url" content="https://skyblock-vault.vercel.app/pet-growth-guide">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Pet Growth Guide — Hypixel SkyBlock 0.28","description":"An original guide to Pet Growth, its official sources and a simple pet XP estimator.","datePublished":"2026-12-11","dateModified":"2026-12-12","mainEntityOfPage":"https://skyblock-vault.vercel.app/pet-growth-guide","author":{"@type":"Organization","name":"SkyBlock Hub"},"publisher":{"@type":"Organization","name":"SkyBlock Hub"}}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#0b151c;--panel:#14252d;--line:#36515a;--text:#edf4ed;--muted:#b0c0ba;--green:#b8df91;--gold:#efd28a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0,#24483d 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--green)}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:940px;margin:auto;padding:0 20px}header{border-bottom:1px solid var(--line);background:#0b171deF;position:sticky;top:0}header .wrap{min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:900;color:var(--text);text-decoration:none;letter-spacing:.7px}.brand span{color:var(--green)}
+main{padding:32px 0 64px}.hero,.panel{border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#1b3438,#13232b);padding:clamp(20px,4vw,34px);margin:0 0 18px}.eyebrow{font-size:11px;letter-spacing:1.8px;font-weight:900;color:var(--green)}h1{font-size:clamp(34px,7vw,58px);line-height:1.06;letter-spacing:-1.8px;margin:10px 0}h2{font-size:23px;line-height:1.2;margin:0 0 12px}h3{font-size:17px;margin:18px 0 5px}p{margin:8px 0;color:var(--muted)}.lead{font-size:18px;color:#dce9de}.callout{padding:14px 16px;border-left:3px solid var(--gold);background:#2b291e;border-radius:8px;color:#eee2bd;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{padding:15px;border:1px solid var(--line);border-radius:10px;background:#102129}.tile b{color:var(--text)}.tile p{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--green)}.calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.calc label{display:block;font-size:13px;color:var(--muted)}input{display:block;width:100%;margin-top:5px;padding:12px;border:1px solid #55716e;border-radius:8px;background:#09171d;color:var(--text);font:inherit}.result{grid-column:1/-1;padding:14px;border:1px solid #55716e;border-radius:9px;background:#0c1d22;color:var(--gold);font-weight:800}small,.fine{font-size:12px;color:var(--muted)}ul{padding-left:22px;color:var(--muted)}li{margin:6px 0}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-block;padding:10px 14px;border-radius:8px;background:#b8df91;color:#14241a;text-decoration:none;font-weight:850}.btn.alt{background:#20383a;color:var(--text);border:1px solid var(--line)}footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:12px}
+@media(max-width:620px){.grid,.calc{grid-template-columns:1fr}header .wrap{padding-top:10px;padding-bottom:10px}table{font-size:12px}th,td{padding:8px 6px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">SKYBLOCK <span>HUB</span></a><a href="/start-here">Start Here</a></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">LIVE-GAME GUIDE · SKYBLOCK 0.28</div>
+<h1>Pet Growth, explained.</h1>
+<p class="lead">Pet Growth replaces the old Pet Luck stat in SkyBlock 0.28. It increases the Pet XP your pets receive from sources that award Pet XP.</p>
+<p class="fine">Checked against Hypixel's official 0.28 release announcement on 12 December 2026. This is an unofficial fan guide, not an official Hypixel resource.</p>
+<div class="actions"><a class="btn" href="#estimator">Try the XP estimator</a><a class="btn alt" href="https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/" target="_blank" rel="noopener noreferrer">Read official 0.28 notes ↗</a></div>
+</section>
+<section class="panel">
+<h2>What does Pet Growth do?</h2>
+<p>Hypixel's release notes state that every 1 point of Pet Growth grants all of your pets 1% more Pet XP from all sources. In practical terms, 100 Pet Growth represents a 100% increase over the base Pet XP amount (twice the base amount), before considering any other game rules that may apply.</p>
+<div class="callout"><b>Important:</b> Pet Growth is not the old Pet Luck stat. Do not use an older Pet Luck setup or drop-chance calculator as if it were a Pet Growth calculator.</div>
+<h3>Quick examples</h3>
+<table><thead><tr><th>Pet Growth</th><th>Extra Pet XP</th><th>Illustrative total</th></tr></thead><tbody>
+<tr><td>0</td><td>0%</td><td>100% of base XP</td></tr>
+<tr><td>25</td><td>25%</td><td>125% of base XP</td></tr>
+<tr><td>50</td><td>50%</td><td>150% of base XP</td></tr>
+<tr><td>100</td><td>100%</td><td>200% of base XP</td></tr>
+</tbody></table>
+<p class="fine">These are direct illustrations of the official per-point rule, not a promise about a particular pet's total level-up time.</p>
+</section>
+<section class="panel">
+<h2>Where can Pet Growth come from?</h2>
+<p>The official 0.28 notes list these examples. Amounts below are the values in the release announcement; check the current in-game item or menu before planning around them.</p>
+<div class="grid">
+<div class="tile"><b>Skill experience boosts</b><p>All Skills EXP Boost: +10. All Skills EXP Super-Boost: +20.</p></div>
+<div class="tile"><b>Skill-specific boosts</b><p>Combat, Farming, Foraging and Mining EXP Boosts list +15 / +30 / +45 / +60 by boost tier.</p></div>
+<div class="tile"><b>Urns and registers</b><p>Cretan Urn: +30. Hephaestus Urn: +60. Jacobus Register: +1.</p></div>
+<div class="tile"><b>Pets and other sources</b><p>Dolphin Pet: +2.5–25 base stat. Reindeer Pet: +1–100 base stat. Taming skill levels 1–60: +1–60.</p></div>
+<div class="tile"><b>Other official sources</b><p>Falcon Shard: +1–10 from Combat. Streamer’s Century Cake: +1.</p></div>
+<div class="tile"><b>Consumables and perks</b><p>Pet Growth Potions: +2.5 / +5 / +7.5 / +10. Diana's Frenzied Growth perk: +25.</p></div>
+<div class="tile"><b>Other listed source</b><p>Beastmaster Crests: +0.1–1 at the lowest tier and +0.5–5 at the highest tier.</p></div>
+</div>
+</section>
+<section class="panel">
+<h2>What changed from Pet Luck?</h2>
+<ul>
+<li>The stat was renamed and its purpose changed: it now improves Pet XP rather than acting as the old Pet Luck stat.</li>
+<li>Many former Pet Luck sources were adjusted to provide Pet Growth instead.</li>
+<li>Several pets that could previously drop in multiple rarities now drop as COMMON, with upgrade paths described in the official notes.</li>
+<li>Hypixel also adjusted drop rates for numerous pets and renamed EXP Boost items to Growth Boosts.</li>
+<li>Pet Luck potions were renamed Pet Growth Potions.</li>
+</ul>
+<p>Because drop tables and pet rarities changed too, a pre-0.28 pet drop guide may no longer describe the live game correctly.</p>
+</section>
+<section class="panel" id="estimator">
+<h2>Pet XP estimator</h2>
+<p>Enter the base Pet XP for an activity and your total Pet Growth. This uses the official +1% per point rule to show an illustrative result.</p>
+<div class="calc">
+<label>Base Pet XP<input id="baseXp" type="number" min="0" step="any" value="1000" inputmode="decimal"></label>
+<label>Total Pet Growth<input id="growth" type="number" min="0" step="any" value="25" inputmode="decimal"></label>
+<div class="result" id="estimate" aria-live="polite">Estimated Pet XP: 1,250</div>
+</div>
+<p class="fine">Formula: base Pet XP × (1 + Pet Growth ÷ 100). This is a simple estimator only; it does not model pet-specific bonuses, rounding, caps or hidden mechanics.</p>
+</section>
+<section class="panel">
+<h2>Practical checklist</h2>
+<ul>
+<li>Check your Pet Growth stat in-game after the 0.28 update.</li>
+<li>Read the description of any Growth Boost before using it.</li>
+<li>Compare the XP benefit with the activity you already plan to do; do not assume every source is worth buying.</li>
+<li>Check whether an old guide still talks about Pet Luck before following its advice.</li>
+<li>Use the official patch notes for changes that are not covered here.</li>
+</ul>
+<div class="actions"><a class="btn alt" href="/start-here">Beginner progression guide</a><a class="btn alt" href="/combat-guide">Combat &amp; Slayer guide</a><a class="btn alt" href="/item-database">Item Database</a></div>
+</section>
+<section class="panel">
+<h2>Source and update policy</h2>
+<p>Primary source: <a href="https://hypixel.net/threads/hypixel-skyblock-0-28-mining-remastered-t5-wolf-slayer-revamps-to-fishing-outpost-pet-luck-clover-helmet.6179435/" target="_blank" rel="noopener noreferrer">Hypixel Team — SkyBlock 0.28 release notes</a>, especially the Pet Growth section.</p>
+<p>SkyBlock Hub is an independent fan-made companion and is not affiliated with Hypixel or Mojang. If Hypixel changes Pet Growth, this guide should be checked against the newest official patch notes before its values are reused.</p>
+</section>
+</main>
+<footer><div class="wrap">SkyBlock Hub · Unofficial Hypixel SkyBlock companion.</div></footer>
+<script>
+(()=>{const base=document.getElementById('baseXp');const growth=document.getElementById('growth');const out=document.getElementById('estimate');const fmt=new Intl.NumberFormat('en-US',{maximumFractionDigits:2});function update(){const b=Number(base.value),g=Number(growth.value);if(base.value===''||growth.value===''||!Number.isFinite(b)||!Number.isFinite(g)||b<0||g<0){out.textContent='Enter valid non-negative numbers.';return;}out.textContent='Estimated Pet XP: '+fmt.format(b*(1+g/100));}base.addEventListener('input',update);growth.addEventListener('input',update);update();})();
+</script>
+</body>
+</html>
